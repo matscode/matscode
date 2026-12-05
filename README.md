@@ -1,6 +1,6 @@
 # Michael Akanji | Principal Software Engineer & Founder
 
-I am a **Principal Software Engineer** with 8 years of experience specializing in high-performance web applications and scalable system architecture. I focus on **software production**—the art of turning complex technical challenges into polished, user-ready products.
+I am a **Principal Software Engineer** with 8 years of experience specializing in high-performance web applications and scalable system architecture. I focus on **software production**, the art of turning complex technical challenges into polished, user-ready products.
 
 I leverage an **AI-augmented workflow** to accelerate development, using LLMs for rapid prototyping, code optimization, and maintaining high velocity without sacrificing architectural integrity.
 
@@ -8,11 +8,19 @@ I leverage an **AI-augmented workflow** to accelerate development, using LLMs fo
 
 ### 🚀 Software Ventures
 
-#### [Outin](https://outin.app)
-A standalone social platform designed to turn digital discovery into real-world experiences. Built to scale connection and event discovery.
+#### [Inndex](https://inndex.pro)
+The canonical index for your career, bringing your professional identity, links, and recent content from across the web into one clean, structured page on an `inndex.page` subdomain or custom domain. Built to be structured for humans and optimized for AI.
+
+- **Canonical Personal Index:** A central hub (`yourname.inndex.page` or a custom domain) that points to your core pages and identity.
+- **Universal Content Stream *(Coming Soon)*:** Pulls recent updates from external sources like X, Substack, and GitHub into one live feed.
+- **Structured Design & Themes:** Combines a design system with curated layouts (including the signature "Book Index" theme) and canvas flexibility.
+- **Privacy Shield:** Protects contact details with built-in email obfuscation to reduce scraper harvesting.
 
 #### [Recontact](https://recontact.matsco.de)
 A private-first contact management vault. Engineered to provide a secure layer for personal identity, keeping contact data isolated from third-party app harvesting.
+
+#### [Outin](https://outin.app)
+A standalone social platform designed to turn digital discovery into real-world experiences. Built to scale connection and event discovery.
 
 ---
 
