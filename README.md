@@ -19,9 +19,6 @@ The canonical index for your career, bringing your professional identity, links,
 #### [Recontact](https://recontact.matsco.de)
 A private-first contact management vault. Engineered to provide a secure layer for personal identity, keeping contact data isolated from third-party app harvesting.
 
-#### [Outin](https://outin.app)
-A standalone social platform designed to turn digital discovery into real-world experiences. Built to scale connection and event discovery.
-
 ---
 
 ### 🛠️ Technical Stack
